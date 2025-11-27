@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "427859853635",
+    "project_id": "echonotes-5667a",
+    "storage_bucket": "echonotes-5667a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427859853635:android:33e5fefe901628cd05eff6",
+        "android_client_info": {
+          "package_name": "com.example.echonotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlnKIoyG0Rh78YdVMmQ1XPrhlmLhA2rEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
