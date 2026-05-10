@@ -1,7 +1,6 @@
 // ignore_for_file: use_build_context_synchronously, deprecated_member_use, unused_local_variable
 
 import 'package:echonotes/features/auth/logic/auth_services.dart';
-import 'package:echonotes/services/subscription_service.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -94,7 +93,6 @@ class _LoginScreenState extends State<LoginScreen>
 
       // Success haptic feedback
       HapticFeedback.mediumImpact();
-      await SubscriptionService().restorePurchases();
       Navigator.pushReplacementNamed(context, '/home');
     } catch (e) {
       // Error haptic feedback

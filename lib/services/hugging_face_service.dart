@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class HuggingFaceService {
-  final String apiKey = "hugging face token";
+  final String apiKey = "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";
   final String baseUrl = "https://api-inference.huggingface.co/models";
 
   Map<String, String> get headers => {

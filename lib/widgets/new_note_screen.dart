@@ -267,8 +267,6 @@ class _NewNoteScreenState extends State<NewNoteScreen> with TickerProviderStateM
 
   @override
   Widget build(BuildContext context) {
-    final size = MediaQuery.of(context).size;
-    
     return Scaffold(
       backgroundColor: const Color(0xFFF5F6FA),
       body: Stack(

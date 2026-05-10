@@ -15,8 +15,8 @@ class _MainAppScreenState extends State<MainAppScreen> with TickerProviderStateM
   late AnimationController _animationController;
   late Animation<double> _fadeAnimation;
 
-  final List<Widget> _screens = [
-    const HomeScreen(),
+  List<Widget> get _screens => [
+    HomeScreen(onViewAll: () => _onItemTapped(1)),
     const NotesScreen(),
     const ProfileScreen(),
   ];

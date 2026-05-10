@@ -5,7 +5,8 @@ import 'package:echonotes/features/notes/data/notes_model.dart';
 import 'package:echonotes/features/auth/logic/auth_services.dart';
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({super.key});
+  final VoidCallback? onViewAll;
+  const HomeScreen({super.key, this.onViewAll});
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -385,7 +386,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
               ),
               TextButton(
                 onPressed: () {
-                  // Navigate to all notes
+                  widget.onViewAll?.call();
                 },
                 child: const Text(
                   'View All',
