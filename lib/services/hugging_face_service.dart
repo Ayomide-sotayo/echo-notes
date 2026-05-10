@@ -1,9 +1,9 @@
-// hugging_face_service.dart
 import 'dart:convert';
 import 'package:http/http.dart' as http;
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 class HuggingFaceService {
-  final String apiKey = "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";
+  final String apiKey = dotenv.get('HUGGING_FACE_TOKEN', fallback: "");
   final String baseUrl = "https://api-inference.huggingface.co/models";
 
   Map<String, String> get headers => {
